@@ -1,27 +1,24 @@
-### POMETRACK WEBSITE:
-- A STATIC WEBSITE WHICH DEMOSTARTE THE PROJECT AIM, RESULTS AND THE MATERIALS USED IN IT
+# POMETRACK
 
-### FEATURES
-- THE MAIN GOAL IN MAKING THIS WEBSITE WAS CREATING A CLEAN, ELEGANT DESIGN WITH A CONVENIENT UX, TO BE USED IN FUTURE MARKITING. HERE ARE SOME BASIC FEATURES I TRIED TO IMPLEMENT:
+A static website which demonstrates a recycled packaging system, to help me market my projects in the future.
 
-### FULLY RESPONSIVE: 
-- I TRIEED TO MAKE MOST OF THE SECTIONS RESPONSIVE SO THAT IT CAN BE PLAYED ON A PC, TABLET EVEN A MOBILE PHONE.
+## Description
 
-## KEY SECTIONS: 
-- THERE ARE SEPARATE PAGES DEDICATED TO ABOUT ME, PROJECTS, SKILLS, RESULTS AND CONTACTS TO PROVIDE FULL INFORMATION.
+This website demonstrates the project aim, results, and the materials used in PomeTrack. The main goal in making this website was creating a clean, simple design with a convenient UX to be used in future marketing. I tried to make most of the sections responsive so that it can be viewed on a PC, tablet, or mobile phone. It has separate sections dedicated to About, Projects, Skills, Results, and Contact to provide full information, along with a clean UI and subtle CSS hover effects.
 
-### USER INTERFACE (UI): 
-- THIS WEBSITE FEATURES CLEAN UI WITH SUBTLE CSS HOVER EFFECTS.
+## Screenshots
 
-### TECHNOLOGIES USED :
-- THE TECHNOLOGY STACK IS QUITE SIMPLE:
---HTML5
---CSS3
+![PomeTrack Website](Project%20pict.png)
 
-### LESSONS I LEARNT:
-- IT HELPED ME TO STREGTH AND REMEMBER MY INFORMATIONS ABOUT WEB DEVELOPMENT MOREOVER, IT HELPED ME SIGNIFICANTLY IN MARKITNG FOR MY PROJECT WHICH WOULD HELP ME IN THE FI
-### HAVE A LOOK:
-FEEL FREE TO CHECK OUT THE LIVE DEMO OF THE PROJECT AND ITS SOURCE CODE:
-DEMO: 
+## Getting Started
 
-REPOSITORY:
+### Dependencies
+
+- Any modern web browser (Chrome, Edge, Firefox, etc.)
+- No extra libraries or packages needed
+
+### Installing
+
+- Download or clone the repository from GitHub:
+  ```bash
+  git clone [https://github.com/OmarYasserDev/POMETRACK.git](https://github.com/OmarYasserDev/POMETRACK.git)
