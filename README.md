@@ -17,6 +17,9 @@ This website demonstrates the project aim, results, and the materials used in Po
 - Any modern web browser (Chrome, Edge, Firefox, etc.)
 - No extra libraries or packages needed
 
+### AI usage:
+- I used the AI just in checking the background color to chose the best gradient, in addition to editing some errors in the margin and the paddings
+
 ### Installing
 
 - Download or clone the repository from GitHub:
